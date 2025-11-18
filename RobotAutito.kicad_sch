@@ -3951,7 +3951,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
+		(property "Footprint" "Package_TO_SOT_SMD:TO-252-2"
 			(at 77.47 137.795 0)
 			(effects
 				(font
@@ -4091,13 +4091,12 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EESTN5:RES0.3"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 61.722 147.32 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Datasheet" "~"
@@ -4359,7 +4358,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P3.50mm"
+		(property "Footprint" "Capacitor_SMD:CP_Elec_4x4.5"
 			(at 59.69 157.48 0)
 			(effects
 				(font
@@ -4438,7 +4437,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 89.8652 157.48 0)
 			(effects
 				(font
@@ -4572,7 +4571,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EESTN5:SW_SPDT_TH_Vertical"
+		(property "Footprint" "Button_Switch_THT:SW_Slide_SPDT_Straight_CK_OS102011MS2Q"
 			(at 49.53 140.97 0)
 			(effects
 				(font
@@ -4710,7 +4709,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EESTN5:Pin_Header_3"
+		(property "Footprint" "Connector_PinHeader_1.00mm:PinHeader_1x03_P1.00mm_Vertical"
 			(at 238.76 46.99 0)
 			(effects
 				(font
@@ -4945,7 +4944,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "54f67573-aa08-4e0d-af39-08e32eb87de4")
-		(property "Reference" "Bornera"
+		(property "Reference" "Bornera2"
 			(at 271.018 89.408 0)
 			(effects
 				(font
@@ -4965,7 +4964,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EESTN5:BORNERA2"
+		(property "Footprint" "TerminalBlock:TerminalBlock_bornier-2_P5.08mm"
 			(at 274.32 83.82 0)
 			(effects
 				(font
@@ -5010,7 +5009,7 @@
 		(instances
 			(project "RobotAutito"
 				(path "/33a19773-0501-4eec-8017-4dd155b190dd"
-					(reference "Bornera")
+					(reference "Bornera2")
 					(unit 1)
 				)
 			)
@@ -5044,7 +5043,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "EESTN5:Pin_Header_3"
+		(property "Footprint" "Connector_PinHeader_1.00mm:PinHeader_1x03_P1.00mm_Vertical"
 			(at 238.76 24.13 0)
 			(effects
 				(font
@@ -5392,7 +5391,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P3.50mm"
+		(property "Footprint" "Capacitor_SMD:CP_Elec_4x4.5"
 			(at 97.79 154.94 0)
 			(effects
 				(font
@@ -5670,7 +5669,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EESTN5:BORNERA2"
+		(property "Footprint" "TerminalBlock:TerminalBlock_bornier-2_P5.08mm"
 			(at 39.37 154.94 0)
 			(effects
 				(font
@@ -6268,7 +6267,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "d43bc4a2-5e18-4ae4-a253-19bf168f130d")
-		(property "Reference" "Bornera"
+		(property "Reference" "Bornera1"
 			(at 213.614 89.408 0)
 			(effects
 				(font
@@ -6288,7 +6287,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "EESTN5:BORNERA2"
+		(property "Footprint" "TerminalBlock:TerminalBlock_bornier-2_P5.08mm"
 			(at 217.17 83.82 0)
 			(effects
 				(font
@@ -6333,7 +6332,7 @@
 		(instances
 			(project "RobotAutito"
 				(path "/33a19773-0501-4eec-8017-4dd155b190dd"
-					(reference "Bornera")
+					(reference "Bornera1")
 					(unit 1)
 				)
 			)
@@ -6565,7 +6564,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 69.5452 163.83 0)
 			(effects
 				(font
